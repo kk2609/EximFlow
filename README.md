@@ -18,9 +18,7 @@ EximFlow is a web-based system designed to manage import-export operations inclu
 * Backend: PHP
 * Database: MySQL
 
-## 📷 Screenshots
 
-(Add your project screenshots here)
 
 ## ⚙️ Installation
 
